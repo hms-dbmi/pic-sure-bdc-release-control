@@ -10,7 +10,7 @@
     },{
       "project_name": "PIC-SURE-FRONTEND Build",
       "project_job_git_key":"PSF",
-      "git_hash": "flat-psama-consents"
+      "git_hash": "feature-harmonization"
     }
   ],
   "source_dataset_s3_url": "s3://bdc-etl-data-d0d6191/data/hpds/pheno-partitioned/datasets/2026-12-03T0346Z/"
