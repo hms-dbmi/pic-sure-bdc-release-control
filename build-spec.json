@@ -13,13 +13,13 @@
       "git_hash": "feature-harmonization"
     }
   ],
-  "source_dataset_s3_url": "s3://bdc-etl-data-d0d6191/data/hpds/pheno-partitioned/datasets/2026-12-03T0346Z/"
+  "source_dataset_s3_url": "s3://bdc-etl-data-d0d6191/data/hpds/pheno-partitioned/datasets/2026-12-17T1449Z/"
   ,
-  "source_destigmatized_dataset_s3_url": "s3://bdc-etl-data-d0d6191/data/hpds/pheno-partitioned/datasets/2026-12-03T0346Z/"  
+  "source_destigmatized_dataset_s3_url": "s3://bdc-etl-data-d0d6191/data/hpds/pheno-partitioned/datasets/2026-12-17T1449Z/"  
   ,
   "source_genomic_dataset_s3_url" :  "s3://avillach-73-bdcatalyst-etl/general/hpds/genomics_javabins/9b/v4.1/releases/2026-11-03/"   
   ,
-  "source_dictionary_db_s3_url" : "s3://bdc-etl-data-d0d6191/data/dictionary/db-dumps/dictionary_db_11-08-26T14.tar"   
+  "source_dictionary_db_s3_url" : "s3://bdc-etl-data-d0d6191/data/dictionary/db-dumps/g46-dev/dictionary_db_12-17-26T14.tar"   
   ,
   "infrastructure_git_hash" : "g41-hosts"
 }
