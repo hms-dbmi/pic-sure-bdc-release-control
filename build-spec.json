@@ -21,5 +21,5 @@
   ,
   "source_dictionary_db_s3_url" : "s3://bdc-etl-data-d0d6191/data/dictionary/db-dumps/g46-dev/dictionary_db_12-23-26T00.tar"   
   ,
-  "infrastructure_git_hash" : "g46-hosts-merge"
+  "infrastructure_git_hash" : "g46-hosts"
 }
