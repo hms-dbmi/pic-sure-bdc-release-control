@@ -19,7 +19,7 @@
   ,
   "source_genomic_dataset_s3_url" :  "s3://avillach-73-bdcatalyst-etl/general/hpds/genomics_javabins/9b/v4.1/releases/2027-01-07/"   
   ,
-  "source_dictionary_db_s3_url" : "s3://bdc-etl-data-d0d6191/data/dictionary/db-dumps/dictionary_db_12-23-26T21.tar"   
+  "source_dictionary_db_s3_url" : "s3://bdc-etl-data-d0d6191/data/dictionary/db-dumps/dictionary_db_12-25-26T05.tar"   
   ,
   "infrastructure_git_hash" : "g46-hosts"
 }
